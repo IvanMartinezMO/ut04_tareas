@@ -1,0 +1,8 @@
+<h1>Usuarios</h1>
+<ul>
+{% for user in usuarios %}
+  <li>{{ user.username }} - {{ user.role }}</li>
+{% empty %}
+  <li>No hay usuarios</li>
+{% endfor %}
+</ul>

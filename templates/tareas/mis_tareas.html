@@ -1,0 +1,10 @@
+{% for tarea in tareas %}
+    <div>
+        <h2>{{ tarea.titulo }}</h2>
+        <p>{{ tarea.descripcion }}</p>
+        <p>Vence: {{ tarea.fecha_entrega }}</p>
+        <p>Estado: {% if tarea.completada %}✅ Completada{% else %}❌ Pendiente{% endif %}</p>
+    </div>
+{% empty %}
+    <p>No tienes tareas todavía.</p>
+{% endfor %}
